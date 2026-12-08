@@ -1,0 +1,6 @@
+# Fichiers générés par Godot (recréés automatiquement)
+.godot/
+*.import.tmp
+# Versions exportées (fabriquées automatiquement en ligne)
+build/web/
+*.zip
